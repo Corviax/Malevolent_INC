@@ -2822,7 +2822,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 75796daf6f01a7741b1ce88601f1cb89, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  damage: 10
+  damage: 1
   range: 100
   fireRate: 10
   impactForce: 70
@@ -6722,7 +6722,7 @@ ParticleSystem:
     rangeCurve:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 10.98
+      scalar: 50
       minScalar: 1
       maxCurve:
         serializedVersion: 2
@@ -6775,7 +6775,7 @@ ParticleSystem:
     intensityCurve:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 20
+      scalar: 0.27
       minScalar: 1
       maxCurve:
         serializedVersion: 2
@@ -6825,7 +6825,7 @@ ParticleSystem:
         m_PreInfinity: 2
         m_PostInfinity: 2
         m_RotationOrder: 4
-    maxLights: 20
+    maxLights: 7
   TrailModule:
     enabled: 0
     mode: 0
