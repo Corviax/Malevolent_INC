@@ -10,31 +10,31 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: a83ed3aa641371643aa5b21f3cf9aa24, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.21647656
+      value: 0.95
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a83ed3aa641371643aa5b21f3cf9aa24, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.000000033747654
+      value: 0.147
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a83ed3aa641371643aa5b21f3cf9aa24, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -10.909041
+      value: -14.09
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a83ed3aa641371643aa5b21f3cf9aa24, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0.651892
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a83ed3aa641371643aa5b21f3cf9aa24, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a83ed3aa641371643aa5b21f3cf9aa24, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0.7583118
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a83ed3aa641371643aa5b21f3cf9aa24, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a83ed3aa641371643aa5b21f3cf9aa24, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -42,7 +42,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a83ed3aa641371643aa5b21f3cf9aa24, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
+      value: -98.631
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a83ed3aa641371643aa5b21f3cf9aa24, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -113,7 +113,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1d87501b62b8dfa4687bad61720c289a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Target
-  health: 15
+  WaitBeforeFading: 10
+  text: {fileID: 0}
+  health: 13
 --- !u!65 &9175265003776480192
 BoxCollider:
   m_ObjectHideFlags: 0

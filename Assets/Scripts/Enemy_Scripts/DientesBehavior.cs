@@ -58,17 +58,17 @@ public class DientesBehaviour : MonoBehaviour
 
             case EnemyState.Walking:
                 FollowPlayer();
-                
-                if(distanceToPlayer <= attackRange)
+
+                if (distanceToPlayer <= attackRange)
                 {
                     _state = EnemyState.Attacking;
                     StartAttack();
                 }
-                
+
                 if (!CanSeePlayer())
                 {
                     _timeSinceLostPlayer += Time.deltaTime;
-                    if(_timeSinceLostPlayer >= losePlayerTime)
+                    if (_timeSinceLostPlayer >= losePlayerTime)
                     {
                         _state = EnemyState.waiting;
                         GotoClosestWaitingPoint();
@@ -82,16 +82,16 @@ public class DientesBehaviour : MonoBehaviour
 
                 break;
 
-                
+
             case EnemyState.Attacking:
                 Attack();
-                if(!_isBiting && distanceToPlayer > attackRange)
+                if (!_isBiting && distanceToPlayer > attackRange)
                 {
                     _state = EnemyState.Walking;
                     _agent.isStopped = false;
                 }
                 break;
-                
+
         }
         UpdateAnimations();
     }
@@ -117,7 +117,7 @@ public class DientesBehaviour : MonoBehaviour
     {
         _agent.isStopped = true;
         _isBiting = true;
-        _animator.SetTrigger(name:"Bite");
+        _animator.SetTrigger(name: "Bite");
     }
     private void FollowPlayer()
     {
@@ -144,7 +144,7 @@ public class DientesBehaviour : MonoBehaviour
         _agent.isStopped = false;
         GoToNextWaitLocation();
         _isWaiting = false;
-     }
+    }
 
     private void GotoClosestWaitingPoint()
     {
@@ -178,7 +178,7 @@ public class DientesBehaviour : MonoBehaviour
     private bool HasClearPathToPlayer()
     {
         var dirToPlayer = (Player.position - transform.position);
-        if(Physics.Raycast(transform.position,dirToPlayer.normalized,out RaycastHit hit, dirToPlayer.magnitude))
+        if (Physics.Raycast(transform.position, dirToPlayer.normalized, out RaycastHit hit, dirToPlayer.magnitude))
         {
             return hit.transform == Player;
         }
