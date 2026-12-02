@@ -36,6 +36,7 @@ public class Target : MonoBehaviour
     void Die ()
     {
         //En caso de no encontrar mejor solucion, incluir scripts de otros enemigo
+        GetComponent<StationaryEnemy>().enabled = false;
         GetComponent<EnemyAI>().enabled = false;
         GetComponent<DientesBehaviour>().enabled = false;
 
