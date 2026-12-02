@@ -14,12 +14,12 @@ GameObject:
   - component: {fileID: 2693866908026208330}
   - component: {fileID: 9036457095323869070}
   - component: {fileID: 7730589855459760368}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: StepExt
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 2147483647
+  m_StaticEditorFlags: 0
   m_IsActive: 1
 --- !u!4 &7410882775841443114
 Transform:
@@ -368,7 +368,7 @@ MonoBehaviour:
   m_PreserveMeshAssetOnDestroy: 0
   assetGuid: 
   m_Mesh: {fileID: 0}
-  m_VersionIndex: 3288
+  m_VersionIndex: 3279
   m_IsSelectable: 1
   m_SelectedFaces: 
   m_SelectedEdges: []
